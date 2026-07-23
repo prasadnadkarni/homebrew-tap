@@ -5,21 +5,21 @@
 class Mobilegate < Formula
   desc "Android APK release gate for CI/CD — PASS/BLOCKED, not a findings report."
   homepage "https://github.com/prasadnadkarni/mobilegate"
-  version "0.4.3"
+  version "0.4.4"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.3/mobilegate_darwin_amd64.tar.gz"
-      sha256 "2cd55495b7a5b9051575fc3a63bc6583ce2a7c33904cd838e610e4981e82ad17"
+      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.4/mobilegate_darwin_amd64.tar.gz"
+      sha256 "909da41f9c0061e90bd22994bc02fe4f1165a94e104c248ed68cf28aab961620"
 
       define_method(:install) do
         bin.install "mobilegate"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.3/mobilegate_darwin_arm64.tar.gz"
-      sha256 "1489a9b85362dfd5fc204c527998b8e12debdc7d32000a5aa9bf33c78d0074f4"
+      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.4/mobilegate_darwin_arm64.tar.gz"
+      sha256 "e06eb69069e44b12340a370298a233191c6e8e37cdd4b01c2711eb7be3c302d9"
 
       define_method(:install) do
         bin.install "mobilegate"
@@ -29,15 +29,15 @@ class Mobilegate < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.3/mobilegate_linux_amd64.tar.gz"
-      sha256 "717a606e36e3bee0b497f4fa89566f19d441e10f159d4cc4e4c2d8a482fc77ed"
+      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.4/mobilegate_linux_amd64.tar.gz"
+      sha256 "30bf26844ed7407d506146b4c07e68ec45d179adaa9ba4763e1b339d5131102e"
       define_method(:install) do
         bin.install "mobilegate"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.3/mobilegate_linux_arm64.tar.gz"
-      sha256 "a6e4a1c068ef90b9c13e46ae8242a9471ae175498da21decc9a28b48ad1b569a"
+      url "https://github.com/prasadnadkarni/mobilegate/releases/download/v0.4.4/mobilegate_linux_arm64.tar.gz"
+      sha256 "33fe9ba81bdd583094c9cee84358cb6b48e0f91032434e7b7852a9dd64cd78b0"
       define_method(:install) do
         bin.install "mobilegate"
       end
